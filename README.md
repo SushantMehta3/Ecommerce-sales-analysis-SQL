@@ -35,73 +35,11 @@ The project consists of five tables:
 ## 📊 Business Questions & SQL Analysis
 
 ### 1. General Sales Insights
-
-1.1. Calculate the total revenue generated over the entire period.
-
-1.2. Calculate revenue excluding returned orders.
-
-1.3. Analyze total revenue by year and month.
-
-1.4. Calculate revenue by product and product category.
-
-1.5. Calculate the Average Order Value (AOV) across all orders.
-
-1.6. Analyze Average Order Value (AOV) by year and month.
-
-1.7. Calculate the average order size by region.
-
 ### 2. Customer Insights
-
-2.1. Identify the top 10 customers based on total revenue spent.
-
-2.2. Calculate the repeat customer rate.
-
-2.3. Calculate the average time between two consecutive orders for the same customer, region-wise.
-
-2.4. Segment customers based on their total spending:
-
-| Customer Segment | Total Spend |
-|---|---|
-| Platinum | Greater than 1500 |
-| Gold | 1000–1500 |
-| Silver | 500–999 |
-| Bronze | Less than 500 |
-
-2.5. Calculate Customer Lifetime Value (CLV).
-
 ### 3. Product & Order Insights
-
-3.1. Identify the top 10 most sold products based on quantity.
-
-3.2. Identify the top 10 most sold products based on revenue.
-
-3.3. Identify products with the highest return rates.
-
-3.4. Calculate return rates by product category.
-
-3.5. Calculate the average product price by region.
-
-3.6. Analyze sales trends for each product category.
-
 ### 4. Temporal Trends
-
-4.1. Analyze monthly sales trends over the past year.
-
-4.2. Analyze changes in Average Order Value (AOV) by month and week.
-
 ### 5. Regional Insights
-
-5.1. Identify regions with the highest and lowest order volumes.
-
-5.2. Calculate revenue by region and compare regional sales performance.
-
 ### 6. Return & Refund Insights
-
-6.1. Calculate the overall return rate by product category.
-
-6.2. Calculate the overall return rate by region.
-
-6.3. Identify customers who make frequent returns.
 
 ## 🛠️ Tools & Technologies
 
